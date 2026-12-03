@@ -1,0 +1,12 @@
+Initial allocation (North-West Corner Rule):
+   30   10    0
+    0   30    0
+    0   10   40
+Initial total cost = 670
+Opportunity cost matrix (delta):
+   0   0   3
+   1   0   1
+   1   0   0
+All delta values of empty cells are >= 0,
+therefore the initial allocation is already OPTIMAL.
+Optimal total cost = 670

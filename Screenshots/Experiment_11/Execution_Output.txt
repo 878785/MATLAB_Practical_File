@@ -1,0 +1,7 @@
+Corner points and their Z values:
+Point (0.00, 0.00) : Z = 0.00
+Point (0.00, 6.00) : Z = 30.00
+Point (2.00, 6.00) : Z = 36.00
+Point (4.00, 0.00) : Z = 12.00
+Point (4.00, 3.00) : Z = 27.00
+Optimum: x1 = 2.00 , x2 = 6.00 , Z = 36.00

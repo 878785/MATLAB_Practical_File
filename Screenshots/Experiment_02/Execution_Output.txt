@@ -1,0 +1,14 @@
+Matrix A:
+   1   2   3
+   0   1   4
+   2   3   1
+Rank of A = 3
+Determinant of A = -1
+Inverse of A (A^-1):
+   11   -7   -5
+   -8    5    4
+    2   -1   -1
+Verification  A * A^-1:
+   1   0   0
+   0   1   0
+   0   0   1

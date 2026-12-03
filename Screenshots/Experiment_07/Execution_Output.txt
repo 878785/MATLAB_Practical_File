@@ -1,0 +1,14 @@
+Data (marks of 20 students):
+ Columns 1 through 16:
+
+   65   70   72   68   75   70   66   70   74   69   72   70   67   71   70   73
+
+ Columns 17 through 20:
+
+   68   70   72   74
+Mean                = 70.3000
+Median              = 70.0000
+Mode                = 70
+Range               = 10
+Variance            = 7.1684
+Standard deviation  = 2.6774

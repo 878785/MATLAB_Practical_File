@@ -1,0 +1,4 @@
+Sample mean = 12.0700 ,  sample s = 0.3592 ,  n = 10
+t statistic = 5.0186  with df = 9
+p-value (two tailed) = 0.000720
+p-value < 0.05 : reject H0 - the mean differs from 11.50.

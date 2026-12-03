@@ -1,0 +1,3 @@
+Binomial : mean = 6.00 , variance = 3.00
+Poisson  : mean = 6.00 , variance = 6.00
+Normal   : mean = 6.00 , variance = 3.00

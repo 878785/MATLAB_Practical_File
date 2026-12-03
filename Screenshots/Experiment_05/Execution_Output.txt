@@ -1,0 +1,15 @@
+Matrix A:
+   1   2   3
+   0   1   4
+   5   6   0
+Characteristic polynomial coefficients:
+    1   -2  -38   -1
+Eigenvalues of A:
+   7.256022
+  -5.229670
+  -0.026353
+p(A) = A^3 + p(2)*A^2 + p(3)*A + p(4)*I:
+   4.8628e-14   6.3949e-14   1.4211e-14
+   7.1054e-14   8.0602e-14  -1.4211e-14
+  -1.7764e-14   1.4211e-14   1.3745e-13
+p(A) is a zero matrix, so the Cayley-Hamilton theorem is verified.
